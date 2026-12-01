@@ -1,0 +1,3 @@
+ALTER TABLE Score ADD INDEX idx_score_archer_round_date (ArcherID, RoundID, ScoreDateTime);
+DROP INDEX IF EXISTS fkScoreArcher ON Score;
+ALTER TABLE Arrow ADD INDEX idx_arrow_end_value (ArcheryEndID, ArrowValue); 
