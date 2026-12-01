@@ -495,30 +495,3 @@ SELECT
     Gender,
     DefaultEquipmentID
 FROM Archer;
-
--- Define MySQL Roles (MySQL 8.0+)
-CREATE ROLE IF NOT EXISTS 'archer_role', 'recorder_role';
-
--- Archer privileges: Read-only on reference tables, public archer view, and scores; can insert staged scores/ends/arrows
-GRANT SELECT ON PublicArcherView TO 'archer_role';
-GRANT SELECT ON Equipment TO 'archer_role';
-GRANT SELECT ON Class TO 'archer_role';
-GRANT SELECT ON Round TO 'archer_role';
-GRANT SELECT ON Competition TO 'archer_role';
-GRANT SELECT ON ArcheryRange TO 'archer_role';
-GRANT SELECT ON Equivalency TO 'archer_role';
-GRANT SELECT, INSERT ON Score TO 'archer_role';
-GRANT SELECT, INSERT ON ArcheryEnd TO 'archer_role';
-GRANT SELECT, INSERT ON Arrow TO 'archer_role';
-
--- Recorder privileges: Full read/write/approval control across all tables
-GRANT SELECT, INSERT, UPDATE, DELETE ON Equipment TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON Class TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON Round TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON Archer TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON Competition TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON Score TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON ArcheryRange TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON ArcheryEnd TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON Equivalency TO 'recorder_role';
-GRANT SELECT, INSERT, UPDATE, DELETE ON Arrow TO 'recorder_role';
