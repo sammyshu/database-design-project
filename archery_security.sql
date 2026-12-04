@@ -29,11 +29,11 @@ BEGIN
     SELECT LAST_INSERT_ID() AS ArcheryEndID;
 END//
 
-CREATE PROCEDURE sp_record_arrow(IN p_end INT, IN p_number INT, IN p_value INT, IN p_isx BOOL)
+CREATE PROCEDURE sp_record_arrow(IN p_end INT, IN p_number INT, IN p_value INT)
 SQL SECURITY DEFINER
 BEGIN
-    INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX)
-    SELECT e.ArcheryEndID, p_number, p_value, p_isx
+    INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue)
+    SELECT e.ArcheryEndID, p_number, p_value
     FROM ArcheryEnd AS e JOIN Score AS s ON s.ScoreID = e.ScoreID
     WHERE e.ArcheryEndID = p_end AND s.Status = 'STAGED';
     IF ROW_COUNT() = 0 THEN

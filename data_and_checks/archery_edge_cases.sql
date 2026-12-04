@@ -55,17 +55,17 @@ INSERT INTO Score (ArcherID, RoundID, EquipmentID, ClassID, CompetitionID, Score
 
 -- PAS-9: Two identically scored arrows
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (34, 3, 7, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (34, 3, 7);
 
 
 -- PAS-10: Two identically scored arrows
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (34, 4, 0, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (34, 4, 0);
 
 
 -- PAS-11: Identically scored arrows...
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (35, 2, 10, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (35, 2, 10);
 
 
 -- PAS-12: Recorder approval
@@ -427,46 +427,36 @@ INSERT INTO ArcheryEnd (ScoreID, ArcheryRangeID, EndNumber) VALUES (999, 40, 1);
 
 -- FAI-65: arrow in wrong order
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (34, 5, 8, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (34, 5, 8);
 
 
 -- FAI-66: arrow in wrong order
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (34, 6, 10, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (34, 6, 10);
 
 
 -- FAI-67: Arrowvalue cannot be more than 10
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (34, 5, 11, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (34, 5, 11);
 
 
 -- FAI-68: Arrow value not negatve
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (34, 5, -1, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (34, 5, -1);
 
 
 -- FAI-69: arrow number 7. An end only has six arrows.
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (34, 7, 0, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (34, 7, 0);
 
 
 -- FAI-70: arrow number 1 recorded twice in the same end.
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (34, 1, 9, FALSE);
-
-
--- FAI-71: IsX is only TRUE for ArrowValue of 10
-
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (35, 3, 9, TRUE);
-
-
--- FAI-72: an arrow with an X should be at the top because X is the tie-breaker (NOTE: Is X in the brief? Where did we get X from? I think I must REMOVE this since X seems to be our own innovation? But why...)
-
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (35, 3, 10, TRUE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (34, 1, 9);
 
 
 -- FAI-73: an arrow for end 999999. That end does not exist.
 
-INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue, IsX) VALUES (999999, 1, 5, FALSE);
+INSERT INTO Arrow (ArcheryEndID, ArrowNumber, ArrowValue) VALUES (999999, 1, 5);
 
 
 -- RECORDER
@@ -496,9 +486,9 @@ UPDATE Score SET CompetitionID = NULL WHERE ScoreID = 7;
 UPDATE ArcheryEnd SET ArcheryRangeID = 1 WHERE ArcheryEndID = 1;
 
 
--- FAI-79: changing arrow 6 of end 1 to a 10 X. That breaks the order (arrow 1 is 9).
+-- FAI-79: changing arrow 6 of end 1 to a 10. That breaks the order (arrow 1 is 9).
 
-UPDATE Arrow SET ArrowValue = 10, IsX = TRUE WHERE ArcheryEndID = 1 AND ArrowNumber = 6;
+UPDATE Arrow SET ArrowValue = 10 WHERE ArcheryEndID = 1 AND ArrowNumber = 6;
 
 
 

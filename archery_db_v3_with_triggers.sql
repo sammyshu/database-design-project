@@ -122,12 +122,10 @@ CREATE TABLE Arrow (
     -- ArrowNumber represents sorted rank (1 = highest to 6 = lowest)
     ArrowNumber TINYINT UNSIGNED NOT NULL,
     ArrowValue TINYINT UNSIGNED NOT NULL,
-    IsX BOOL NOT NULL DEFAULT FALSE,
     CONSTRAINT FK_ArrowEnd FOREIGN KEY (ArcheryEndID) REFERENCES ArcheryEnd (ArcheryEndID) ON UPDATE CASCADE ON DELETE CASCADE,
     CONSTRAINT UQ_ArrowNumberInEnd UNIQUE (ArcheryEndID, ArrowNumber),
     CONSTRAINT CK_ArrowValue CHECK (ArrowValue BETWEEN 0 AND 10),
-    CONSTRAINT CK_ArrowNumber CHECK (ArrowNumber BETWEEN 1 AND 6),
-    CONSTRAINT CK_ArrowXis10 CHECK ((IsX = TRUE AND ArrowValue = 10) OR IsX = FALSE)
+    CONSTRAINT CK_ArrowNumber CHECK (ArrowNumber BETWEEN 1 AND 6)
 );
 
 -- ============================================================================
@@ -438,7 +436,7 @@ END//
 -- TRIGGERS: Arrow (Enforce Descending Score Order Highest-to-Lowest)
 -- ============================================================================
 
--- FIX #11: Ensure ArrowNumber 1..6 reflects highest-to-lowest ArrowValue (and IsX tie-breaker)
+-- FIX #11: Ensure ArrowNumber 1..6 reflects highest-to-lowest ArrowValue
 CREATE TRIGGER TR_ArrowDescendingOrderBeforeInsert
 BEFORE INSERT ON Arrow
 FOR EACH ROW
@@ -449,9 +447,9 @@ BEGIN
       FROM Arrow
      WHERE ArcheryEndID = NEW.ArcheryEndID
        AND (
-           (ArrowNumber < NEW.ArrowNumber AND (ArrowValue < NEW.ArrowValue OR (ArrowValue = NEW.ArrowValue AND IsX = FALSE AND NEW.IsX = TRUE)))
+           (ArrowNumber < NEW.ArrowNumber AND ArrowValue < NEW.ArrowValue)
            OR
-           (ArrowNumber > NEW.ArrowNumber AND (ArrowValue > NEW.ArrowValue OR (ArrowValue = NEW.ArrowValue AND IsX = TRUE AND NEW.IsX = FALSE)))
+           (ArrowNumber > NEW.ArrowNumber AND ArrowValue > NEW.ArrowValue)
        );
 
     IF v_ViolationCount > 0 THEN
@@ -470,9 +468,9 @@ BEGIN
      WHERE ArcheryEndID = NEW.ArcheryEndID
        AND ArrowID != OLD.ArrowID
        AND (
-           (ArrowNumber < NEW.ArrowNumber AND (ArrowValue < NEW.ArrowValue OR (ArrowValue = NEW.ArrowValue AND IsX = FALSE AND NEW.IsX = TRUE)))
+           (ArrowNumber < NEW.ArrowNumber AND ArrowValue < NEW.ArrowValue)
            OR
-           (ArrowNumber > NEW.ArrowNumber AND (ArrowValue > NEW.ArrowValue OR (ArrowValue = NEW.ArrowValue AND IsX = TRUE AND NEW.IsX = FALSE)))
+           (ArrowNumber > NEW.ArrowNumber AND ArrowValue > NEW.ArrowValue)
        );
 
     IF v_ViolationCount > 0 THEN
