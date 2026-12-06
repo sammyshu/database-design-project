@@ -1,0 +1,15 @@
+SQL-GPT prompts to try in a Kinetica workbook
+(type them into the SQL-GPT box, then compare its SQL with the queries in kinetica_analysis.sql)
+
+1. Which equipment type has the highest average arrow score?
+2. Show the average arrow value at each distance for Recurve archers.
+3. Who has the highest total score on each round?
+4. How many scores are still STAGED, grouped by year?
+5. List the championship competitions in 2025 and how many scores were entered in each.
+6. Which archers have shot more than one competition?
+7. Show staged scores whose average arrow is much higher than the average for the same class and equipment.
+
+Things to note down for the report:
+- Did the generated SQL run first time?
+- Was it correct? (check against the hand-written query)
+- Where did it go wrong? (e.g. joins between Score, ArcheryEnd and Arrow, or comparing totals across rounds with different arrow counts)

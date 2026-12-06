@@ -1,0 +1,17 @@
+ClassID,ClassName,Gender,MinAge,MaxAge
+1,Female Open,F,,
+2,Male Open,M,,
+3,50+ Female,F,50,
+4,50+ Male,M,50,
+5,60+ Female,F,60,
+6,60+ Male,M,60,
+7,70+ Female,F,70,
+8,70+ Male,M,70,
+9,Under 21 Female,F,,20
+10,Under 21 Male,M,,20
+11,Under 18 Female,F,,17
+12,Under 18 Male,M,,17
+13,Under 16 Female,F,,15
+14,Under 16 Male,M,,15
+15,Under 14 Female,F,,13
+16,Under 14 Male,M,,13

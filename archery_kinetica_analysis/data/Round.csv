@@ -1,0 +1,500 @@
+RoundID,RoundName
+1,WA90/1440
+2,WA70/1440
+3,WA60/1440
+4,AA50/1440
+5,AA40/1440
+6,Long Sydney
+7,Sydney
+8,Hobart
+9,Perth
+10,WA900
+11,WA720 (70m)
+12,Practice 70m
+13,Practice 30m
+14,Practice 20m 5 ends
+16,Old Club Round (5 ranges)
+17,Club 90-70 5e
+18,Club 90-70 6e
+19,Club 90-70 6e mixed
+20,Club 90-60 5e
+21,Club 90-60 6e
+22,Club 90-60 6e mixed
+23,Club 90-50 5e
+24,Club 90-50 6e
+25,Club 90-50 6e mixed
+26,Club 90-40 5e
+27,Club 90-40 6e
+28,Club 90-40 6e mixed
+29,Club 90-30 5e
+30,Club 90-30 6e
+31,Club 90-30 6e mixed
+32,Club 90-20 5e
+33,Club 90-20 6e
+34,Club 90-20 6e mixed
+35,Club 70-60 5e
+36,Club 70-60 6e
+37,Club 70-60 6e mixed
+38,Club 70-50 5e
+39,Club 70-50 6e
+40,Club 70-50 6e mixed
+41,Club 70-40 5e
+42,Club 70-40 6e
+43,Club 70-40 6e mixed
+44,Club 70-30 5e
+45,Club 70-30 6e
+46,Club 70-30 6e mixed
+47,Club 70-20 5e
+48,Club 70-20 6e
+49,Club 70-20 6e mixed
+50,Club 60-50 5e
+51,Club 60-50 6e
+52,Club 60-50 6e mixed
+53,Club 60-40 5e
+54,Club 60-40 6e
+55,Club 60-40 6e mixed
+56,Club 60-30 5e
+57,Club 60-30 6e
+58,Club 60-30 6e mixed
+59,Club 60-20 5e
+60,Club 60-20 6e
+61,Club 60-20 6e mixed
+62,Club 50-40 5e
+63,Club 50-40 6e
+64,Club 50-40 6e mixed
+65,Club 50-30 5e
+66,Club 50-30 6e
+67,Club 50-30 6e mixed
+68,Club 50-20 5e
+69,Club 50-20 6e
+70,Club 50-20 6e mixed
+71,Club 40-30 5e
+72,Club 40-30 6e
+73,Club 40-30 6e mixed
+74,Club 40-20 5e
+75,Club 40-20 6e
+76,Club 40-20 6e mixed
+77,Club 30-20 5e
+78,Club 30-20 6e
+79,Club 30-20 6e mixed
+80,Club 90-70-60 5e
+81,Club 90-70-60 6e
+82,Club 90-70-60 6e mixed
+83,Club 90-70-50 5e
+84,Club 90-70-50 6e
+85,Club 90-70-50 6e mixed
+86,Club 90-70-40 5e
+87,Club 90-70-40 6e
+88,Club 90-70-40 6e mixed
+89,Club 90-70-30 5e
+90,Club 90-70-30 6e
+91,Club 90-70-30 6e mixed
+92,Club 90-70-20 5e
+93,Club 90-70-20 6e
+94,Club 90-70-20 6e mixed
+95,Club 90-60-50 5e
+96,Club 90-60-50 6e
+97,Club 90-60-50 6e mixed
+98,Club 90-60-40 5e
+99,Club 90-60-40 6e
+100,Club 90-60-40 6e mixed
+101,Club 90-60-30 5e
+102,Club 90-60-30 6e
+103,Club 90-60-30 6e mixed
+104,Club 90-60-20 5e
+105,Club 90-60-20 6e
+106,Club 90-60-20 6e mixed
+107,Club 90-50-40 5e
+108,Club 90-50-40 6e
+109,Club 90-50-40 6e mixed
+110,Club 90-50-30 5e
+111,Club 90-50-30 6e
+112,Club 90-50-30 6e mixed
+113,Club 90-50-20 5e
+114,Club 90-50-20 6e
+115,Club 90-50-20 6e mixed
+116,Club 90-40-30 5e
+117,Club 90-40-30 6e
+118,Club 90-40-30 6e mixed
+119,Club 90-40-20 5e
+120,Club 90-40-20 6e
+121,Club 90-40-20 6e mixed
+122,Club 90-30-20 5e
+123,Club 90-30-20 6e
+124,Club 90-30-20 6e mixed
+125,Club 70-60-50 5e
+126,Club 70-60-50 6e
+127,Club 70-60-50 6e mixed
+128,Club 70-60-40 5e
+129,Club 70-60-40 6e
+130,Club 70-60-40 6e mixed
+131,Club 70-60-30 5e
+132,Club 70-60-30 6e
+133,Club 70-60-30 6e mixed
+134,Club 70-60-20 5e
+135,Club 70-60-20 6e
+136,Club 70-60-20 6e mixed
+137,Club 70-50-40 5e
+138,Club 70-50-40 6e
+139,Club 70-50-40 6e mixed
+140,Club 70-50-30 5e
+141,Club 70-50-30 6e
+142,Club 70-50-30 6e mixed
+143,Club 70-50-20 5e
+144,Club 70-50-20 6e
+145,Club 70-50-20 6e mixed
+146,Club 70-40-30 5e
+147,Club 70-40-30 6e
+148,Club 70-40-30 6e mixed
+149,Club 70-40-20 5e
+150,Club 70-40-20 6e
+151,Club 70-40-20 6e mixed
+152,Club 70-30-20 5e
+153,Club 70-30-20 6e
+154,Club 70-30-20 6e mixed
+155,Club 60-50-40 5e
+156,Club 60-50-40 6e
+157,Club 60-50-40 6e mixed
+158,Club 60-50-30 5e
+159,Club 60-50-30 6e
+160,Club 60-50-30 6e mixed
+161,Club 60-50-20 5e
+162,Club 60-50-20 6e
+163,Club 60-50-20 6e mixed
+164,Club 60-40-30 5e
+165,Club 60-40-30 6e
+166,Club 60-40-30 6e mixed
+167,Club 60-40-20 5e
+168,Club 60-40-20 6e
+169,Club 60-40-20 6e mixed
+170,Club 60-30-20 5e
+171,Club 60-30-20 6e
+172,Club 60-30-20 6e mixed
+173,Club 50-40-30 5e
+174,Club 50-40-30 6e
+175,Club 50-40-30 6e mixed
+176,Club 50-40-20 5e
+177,Club 50-40-20 6e
+178,Club 50-40-20 6e mixed
+179,Club 50-30-20 5e
+180,Club 50-30-20 6e
+181,Club 50-30-20 6e mixed
+182,Club 40-30-20 5e
+183,Club 40-30-20 6e
+184,Club 40-30-20 6e mixed
+185,Club 90-70-60-50 5e
+186,Club 90-70-60-50 6e
+187,Club 90-70-60-50 6e mixed
+188,Club 90-70-60-40 5e
+189,Club 90-70-60-40 6e
+190,Club 90-70-60-40 6e mixed
+191,Club 90-70-60-30 5e
+192,Club 90-70-60-30 6e
+193,Club 90-70-60-30 6e mixed
+194,Club 90-70-60-20 5e
+195,Club 90-70-60-20 6e
+196,Club 90-70-60-20 6e mixed
+197,Club 90-70-50-40 5e
+198,Club 90-70-50-40 6e
+199,Club 90-70-50-40 6e mixed
+200,Club 90-70-50-30 5e
+201,Club 90-70-50-30 6e
+202,Club 90-70-50-30 6e mixed
+203,Club 90-70-50-20 5e
+204,Club 90-70-50-20 6e
+205,Club 90-70-50-20 6e mixed
+206,Club 90-70-40-30 5e
+207,Club 90-70-40-30 6e
+208,Club 90-70-40-30 6e mixed
+209,Club 90-70-40-20 5e
+210,Club 90-70-40-20 6e
+211,Club 90-70-40-20 6e mixed
+212,Club 90-70-30-20 5e
+213,Club 90-70-30-20 6e
+214,Club 90-70-30-20 6e mixed
+215,Club 90-60-50-40 5e
+216,Club 90-60-50-40 6e
+217,Club 90-60-50-40 6e mixed
+218,Club 90-60-50-30 5e
+219,Club 90-60-50-30 6e
+220,Club 90-60-50-30 6e mixed
+221,Club 90-60-50-20 5e
+222,Club 90-60-50-20 6e
+223,Club 90-60-50-20 6e mixed
+224,Club 90-60-40-30 5e
+225,Club 90-60-40-30 6e
+226,Club 90-60-40-30 6e mixed
+227,Club 90-60-40-20 5e
+228,Club 90-60-40-20 6e
+229,Club 90-60-40-20 6e mixed
+230,Club 90-60-30-20 5e
+231,Club 90-60-30-20 6e
+232,Club 90-60-30-20 6e mixed
+233,Club 90-50-40-30 5e
+234,Club 90-50-40-30 6e
+235,Club 90-50-40-30 6e mixed
+236,Club 90-50-40-20 5e
+237,Club 90-50-40-20 6e
+238,Club 90-50-40-20 6e mixed
+239,Club 90-50-30-20 5e
+240,Club 90-50-30-20 6e
+241,Club 90-50-30-20 6e mixed
+242,Club 90-40-30-20 5e
+243,Club 90-40-30-20 6e
+244,Club 90-40-30-20 6e mixed
+245,Club 70-60-50-40 5e
+246,Club 70-60-50-40 6e
+247,Club 70-60-50-40 6e mixed
+248,Club 70-60-50-30 5e
+249,Club 70-60-50-30 6e
+250,Club 70-60-50-30 6e mixed
+251,Club 70-60-50-20 5e
+252,Club 70-60-50-20 6e
+253,Club 70-60-50-20 6e mixed
+254,Club 70-60-40-30 5e
+255,Club 70-60-40-30 6e
+256,Club 70-60-40-30 6e mixed
+257,Club 70-60-40-20 5e
+258,Club 70-60-40-20 6e
+259,Club 70-60-40-20 6e mixed
+260,Club 70-60-30-20 5e
+261,Club 70-60-30-20 6e
+262,Club 70-60-30-20 6e mixed
+263,Club 70-50-40-30 5e
+264,Club 70-50-40-30 6e
+265,Club 70-50-40-30 6e mixed
+266,Club 70-50-40-20 5e
+267,Club 70-50-40-20 6e
+268,Club 70-50-40-20 6e mixed
+269,Club 70-50-30-20 5e
+270,Club 70-50-30-20 6e
+271,Club 70-50-30-20 6e mixed
+272,Club 70-40-30-20 5e
+273,Club 70-40-30-20 6e
+274,Club 70-40-30-20 6e mixed
+275,Club 60-50-40-30 5e
+276,Club 60-50-40-30 6e
+277,Club 60-50-40-30 6e mixed
+278,Club 60-50-40-20 5e
+279,Club 60-50-40-20 6e
+280,Club 60-50-40-20 6e mixed
+281,Club 60-50-30-20 5e
+282,Club 60-50-30-20 6e
+283,Club 60-50-30-20 6e mixed
+284,Club 60-40-30-20 5e
+285,Club 60-40-30-20 6e
+286,Club 60-40-30-20 6e mixed
+287,Club 50-40-30-20 5e
+288,Club 50-40-30-20 6e
+289,Club 50-40-30-20 6e mixed
+290,Practice 90m 5e 122cm
+291,Practice 90m 5e 80cm
+292,Practice 90m 6e 122cm
+293,Practice 90m 6e 80cm
+294,Practice 70m 5e 122cm
+295,Practice 70m 5e 80cm
+296,Practice 70m 6e 122cm
+297,Practice 70m 6e 80cm
+298,Practice 60m 5e 122cm
+299,Practice 60m 5e 80cm
+300,Practice 60m 6e 122cm
+301,Practice 60m 6e 80cm
+302,Practice 50m 5e 122cm
+303,Practice 50m 5e 80cm
+304,Practice 50m 6e 122cm
+305,Practice 50m 6e 80cm
+306,Practice 40m 5e 122cm
+307,Practice 40m 5e 80cm
+308,Practice 40m 6e 122cm
+309,Practice 40m 6e 80cm
+310,Practice 30m 5e 122cm
+311,Practice 30m 5e 80cm
+312,Practice 30m 6e 122cm
+313,Practice 30m 6e 80cm
+314,Practice 20m 5e 122cm
+315,Practice 20m 5e 80cm
+316,Practice 20m 6e 122cm
+317,Practice 20m 6e 80cm
+318,Heritage 90-70-60-50-40 5e
+319,Heritage 90-70-60-50-40 6e
+320,Heritage 90-70-60-50-30 5e
+321,Heritage 90-70-60-50-20 5e
+322,Heritage 90-70-60-50-20 6e
+323,Heritage 90-70-60-40-30 5e
+324,Heritage 90-70-60-40-30 6e
+325,Heritage 90-70-60-40-20 5e
+326,Heritage 90-70-60-40-20 6e
+327,Heritage 90-70-50-40-30 5e
+328,Heritage 90-70-50-40-20 5e
+329,Heritage 90-70-50-40-20 6e
+330,Heritage 90-70-50-30-20 6e
+331,Heritage 90-70-40-30-20 5e
+332,Heritage 90-70-40-30-20 6e
+333,Heritage 90-60-50-40-30 5e
+334,Heritage 90-60-50-40-20 5e
+335,Heritage 90-60-50-40-20 6e
+336,Heritage 90-60-50-30-20 5e
+337,Heritage 90-60-50-30-20 6e
+338,Heritage 90-60-40-30-20 5e
+339,Heritage 90-50-40-30-20 5e
+340,Heritage 90-50-40-30-20 6e
+341,Heritage 70-60-50-40-30 5e
+342,Heritage 70-60-50-40-30 6e
+343,Heritage 70-60-50-40-20 5e
+344,Heritage 70-60-50-40-20 6e
+345,Heritage 70-60-50-30-20 5e
+346,Heritage 70-60-50-30-20 6e
+347,Heritage 70-60-40-30-20 5e
+348,Heritage 70-60-40-30-20 6e
+349,Heritage 70-50-40-30-20 6e
+350,Heritage 60-50-40-30-20 5e
+351,Heritage 90-70-60-50-40-30 5e
+352,Heritage 90-70-60-50-40-20 5e
+353,Heritage 90-70-60-50-30-20 5e
+354,Heritage 90-70-60-50-30-20 6e
+355,Heritage 90-70-50-40-30-20 5e
+356,Heritage 90-70-50-40-30-20 6e
+357,Heritage 90-60-50-40-30-20 5e
+358,Heritage 90-60-50-40-30-20 6e
+359,Heritage 70-60-50-40-30-20 5e
+360,Heritage 70-60-50-40-30-20 6e
+361,2x90m 5e 122cm
+362,2x90m 5e 80cm
+363,2x90m 6e 122cm
+364,2x90m 6e 80cm
+365,3x90m 5e 122cm
+366,3x90m 5e 80cm
+367,3x90m 6e 122cm
+368,3x90m 6e 80cm
+369,4x90m 5e 122cm
+370,4x90m 5e 80cm
+371,4x90m 6e 122cm
+372,4x90m 6e 80cm
+373,2x70m 5e 80cm
+374,2x70m 6e 122cm
+375,2x70m 6e 80cm
+376,3x70m 5e 122cm
+377,3x70m 5e 80cm
+378,3x70m 6e 122cm
+379,3x70m 6e 80cm
+380,4x70m 5e 122cm
+381,4x70m 6e 122cm
+382,4x70m 6e 80cm
+383,2x60m 5e 122cm
+384,2x60m 5e 80cm
+385,2x60m 6e 122cm
+386,2x60m 6e 80cm
+387,3x60m 5e 122cm
+388,3x60m 5e 80cm
+389,3x60m 6e 122cm
+390,3x60m 6e 80cm
+391,4x60m 5e 122cm
+392,4x60m 5e 80cm
+393,4x60m 6e 122cm
+394,4x60m 6e 80cm
+395,2x50m 5e 80cm
+396,2x50m 6e 122cm
+397,3x50m 5e 122cm
+398,3x50m 6e 80cm
+399,4x50m 5e 122cm
+400,4x50m 5e 80cm
+401,4x50m 6e 122cm
+402,4x50m 6e 80cm
+403,2x40m 5e 122cm
+404,2x40m 5e 80cm
+405,2x40m 6e 80cm
+406,3x40m 5e 122cm
+407,3x40m 5e 80cm
+408,3x40m 6e 80cm
+409,4x40m 5e 122cm
+410,4x40m 5e 80cm
+411,4x40m 6e 122cm
+412,4x40m 6e 80cm
+413,2x30m 5e 122cm
+414,2x30m 5e 80cm
+415,2x30m 6e 122cm
+416,2x30m 6e 80cm
+417,3x30m 5e 122cm
+418,3x30m 5e 80cm
+419,3x30m 6e 122cm
+420,3x30m 6e 80cm
+421,4x30m 5e 122cm
+422,4x30m 5e 80cm
+423,4x30m 6e 122cm
+424,4x30m 6e 80cm
+425,2x20m 5e 122cm
+426,2x20m 5e 80cm
+427,2x20m 6e 122cm
+428,2x20m 6e 80cm
+429,3x20m 5e 122cm
+430,3x20m 5e 80cm
+431,3x20m 6e 122cm
+432,3x20m 6e 80cm
+433,4x20m 5e 122cm
+434,4x20m 5e 80cm
+435,4x20m 6e 80cm
+436,Club 90-70-60 5e mixed
+437,Club 90-70-50 5e mixed
+438,Club 90-70-40 5e mixed
+439,Club 90-70-30 5e mixed
+440,Club 90-60-40 5e mixed
+441,Club 90-60-30 5e mixed
+442,Club 90-60-20 5e mixed
+443,Club 90-50-40 5e mixed
+444,Club 90-50-30 5e mixed
+445,Club 90-50-20 5e mixed
+446,Club 90-40-20 5e mixed
+447,Club 90-30-20 5e mixed
+448,Club 70-60-50 5e mixed
+449,Club 70-60-40 5e mixed
+450,Club 70-60-30 5e mixed
+451,Club 70-60-20 5e mixed
+452,Club 70-50-40 5e mixed
+453,Club 70-50-30 5e mixed
+454,Club 70-50-20 5e mixed
+455,Club 70-40-30 5e mixed
+456,Club 70-40-20 5e mixed
+457,Club 60-50-40 5e mixed
+458,Club 60-50-30 5e mixed
+459,Club 60-50-20 5e mixed
+460,Club 60-40-30 5e mixed
+461,Club 60-40-20 5e mixed
+462,Club 60-30-20 5e mixed
+463,Club 50-40-30 5e mixed
+464,Club 50-40-20 5e mixed
+465,Club 50-30-20 5e mixed
+466,Club 40-30-20 5e mixed
+467,Club 90-70-60-50 5e mixed
+468,Club 90-70-60-40 5e mixed
+469,Club 90-70-60-30 5e mixed
+470,Club 90-70-60-20 5e mixed
+471,Club 90-70-50-40 5e mixed
+472,Club 90-70-50-30 5e mixed
+473,Club 90-70-50-20 5e mixed
+474,Club 90-70-40-30 5e mixed
+475,Club 90-70-40-20 5e mixed
+476,Club 90-70-30-20 5e mixed
+477,Club 90-60-50-40 5e mixed
+478,Club 90-60-50-30 5e mixed
+479,Club 90-60-50-20 5e mixed
+480,Club 90-60-40-30 5e mixed
+481,Club 90-60-40-20 5e mixed
+482,Club 90-60-30-20 5e mixed
+483,Club 90-50-40-30 5e mixed
+484,Club 90-50-40-20 5e mixed
+485,Club 90-50-30-20 5e mixed
+486,Club 90-40-30-20 5e mixed
+487,Club 70-60-50-40 5e mixed
+488,Club 70-60-50-30 5e mixed
+489,Club 70-60-50-20 5e mixed
+490,Club 70-60-40-30 5e mixed
+491,Club 70-60-40-20 5e mixed
+492,Club 70-60-30-20 5e mixed
+493,Club 70-50-40-30 5e mixed
+494,Club 70-50-40-20 5e mixed
+495,Club 70-50-30-20 5e mixed
+496,Club 70-40-30-20 5e mixed
+497,Club 60-50-40-20 5e mixed
+498,Club 60-50-30-20 5e mixed
+499,Club 60-40-30-20 5e mixed
+500,Club 50-40-30-20 5e mixed
