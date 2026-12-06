@@ -137,7 +137,7 @@ ORDER BY TotalPoints DESC, ScoreDateTime DESC;
 
 -- Results of a competition.
 SELECT ClassName, EquipmentName, CompetitionPlace, FirstName, LastName,
-       RoundName, TotalPoints, Tens, Xs
+       RoundName, TotalPoints, Tens
 FROM CompetitionResultsView
 WHERE CompetitionID = (SELECT MIN(CompetitionID) FROM CompetitionResultsView)
 ORDER BY ClassID, EquipmentID, CompetitionPlace;
