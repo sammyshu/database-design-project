@@ -344,7 +344,7 @@ ORDER BY s.ScoreDateTime;
 
 Showing 5 of 80 rows.
 
-**Index that serves it:** `Score (Status, ScoreDateTime)`.
+**Index:** none extra. `Score (Status, ScoreDateTime)` was tested in Week 09 and dropped, because about one score in six is staged and only the recorder runs this query.
 
 ### Use case 11: Approve or reject a staged score
 **Who:** Recorder
@@ -454,4 +454,4 @@ Check it with the second query from use case 4. It now returns three rows.
 - A score total is always calculated from the arrows. It is not stored, so it can never disagree with the arrows.
 - Only approved scores count towards results, personal bests and club bests.
 - If a transaction fails halfway, `ROLLBACK;` undoes everything since `START TRANSACTION;`.
-- The rules these use cases depend on are checked in `02_archery_checks.sql`.
+- The rules these use cases depend on are checked in `data_and_checks/archery_edge_cases.sql`.

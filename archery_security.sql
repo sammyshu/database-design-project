@@ -106,7 +106,9 @@ END//
 
 DELIMITER ;
 
-CREATE ROLE IF NOT EXISTS ArcheryArcherRole, ArcheryRecorderRole, ArcheryAppRole;
+CREATE ROLE IF NOT EXISTS ArcheryArcherRole;
+CREATE ROLE IF NOT EXISTS ArcheryRecorderRole;
+CREATE ROLE IF NOT EXISTS ArcheryAppRole;
 
 GRANT SELECT ON PublicArcherView TO ArcheryArcherRole, ArcheryRecorderRole;
 GRANT SELECT ON CompetitionResultsView TO ArcheryArcherRole, ArcheryRecorderRole;
