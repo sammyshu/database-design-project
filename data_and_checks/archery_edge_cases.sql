@@ -1,6 +1,6 @@
 
 -- These are the edge case tests. Run the database and data first.
-autocommit = 0;
+SET autocommit = 0;
 START TRANSACTION;
 -- Strict mode for the ENUM Columns (In MariaDB Enum Columns sometimes don't throw proper errors)
 SET SESSION sql_mode = 'STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION';
