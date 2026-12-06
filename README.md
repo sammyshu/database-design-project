@@ -8,11 +8,11 @@ The design work, meeting notes and weekly write-ups are on our Confluence space.
 
 | Member | Role | Main SQL work |
 |---|---|---|
-| Ramy AlCheikh Ali | Team Leader | Reporting views and their tests |
-| Sammy Alabsi | Developer | Schema, triggers, test data, merging |
+| Sammy Alabsi | Team leader (from 24 Nov), developer | Schema, triggers, test data, reviewing and merging |
+| Ramy AlCheikh Ali | Team leader until 24 Nov | Reporting views and their tests |
 | Mohamed Ali Gueydi | Innovator | Use cases and their SQL, index testing |
-| Youssef Alrefo | Researcher | Kinetica analysis |
-| Hend Alali | Quality Checker | Roles, grants and procedures |
+| Youssef Alrefo | Researcher | Test data, Kinetica analysis |
+| Hend Alali | Quality checker | Roles, grants and procedures |
 
 ### Files
 
