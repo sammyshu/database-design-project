@@ -24,4 +24,5 @@
 - Average arrow value is used instead of total score because rounds have different numbers of arrows.
 - The data is generated, so patterns like "compound scores highest" come from how it was generated, not from real archers. The point is that the schema supports these questions; with real scores the same queries give real results.
 - If Kinetica complains about the table name Round, put it in double quotes ("Round").
-- The queries were checked against the CSVs in SQLite. They haven't been run in Kinetica yet.
+- The queries were first checked against the CSVs in SQLite. The Kinetica Cloud free account never finished provisioning, so we ran Kinetica Developer Edition locally in Docker (WSL). All ten tables imported and every block ran unchanged, with the same results as MariaDB 10.11.16.
+- SQL-GPT was asked seven questions. The generated SQL and how it compared with ours are on the Week 10 Confluence page.
