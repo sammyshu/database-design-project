@@ -344,7 +344,7 @@ ORDER BY s.ScoreDateTime;
 
 Showing 5 of 80 rows.
 
-**Index:** none extra. `Score (Status, ScoreDateTime)` was tested in Week 09 and dropped, because about one score in six is staged and only the recorder runs this query.
+**Index that serves it:** `Score (Status, ScoreDateTime)`. It reads the 80 staged scores already in date order instead of scanning all 500 (Week 09).
 
 ### Use case 11: Approve or reject a staged score
 **Who:** Recorder

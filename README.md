@@ -41,4 +41,4 @@ On an empty database, run in this order:
 4. `archery_views.sql`
 5. `archery_security.sql`
 
-Then `04_archery_view_tests.sql` and the edge cases (`run_edge_cases.cmd` runs them and saves the output). `index_testing.sql` adds and drops each index itself, so run it after step 2 and before `indexes.sql`. Written for XAMPP (MariaDB). The security file needs a user that can create roles.
+Then `04_archery_view_tests.sql` and the edge cases (`run_edge_cases.cmd` runs them and saves the output). `index_testing.sql` removes the candidate indexes first and finishes with the same five indexes as `indexes.sql`, so it can be run any time after the data is loaded. Written for XAMPP (MariaDB). The security file needs a user that can create roles.
