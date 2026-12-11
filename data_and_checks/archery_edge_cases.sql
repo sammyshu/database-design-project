@@ -527,5 +527,4 @@ SHOW COLUMNS FROM PublicArcherView;
 INSERT INTO Round (RoundName) VALUES ('KG-1 Empty Round');
 
 
--- More checks to be added for privacy and other things most likely
 ROLLBACK;
